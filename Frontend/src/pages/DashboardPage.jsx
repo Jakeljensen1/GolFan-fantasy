@@ -3,6 +3,7 @@ import { Link } from "react-router-dom"
 import { useAuth } from "../context/AuthContext";
 import { getUserLineups } from "../services/lineupService";
 import { getTournaments } from "../services/tournamentService";
+import UserLineup from "../components/UserLineup";
 import TournamentCard from "../components/TournamentCard";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
@@ -49,10 +50,25 @@ export default function DashboardPage() {
             >
               <div className="card">
                 <p>{l.tournament.name}</p>
+                {l ? (
+                  <UserLineup lineup={l} />
+                ) : (
+                  <p>You have not created a lineup for this tournament.</p>
+                )}
               </div>
             </Link>
           ))}
         </div>
+
+        {/* <div className="section">
+          <h2>Your Lineup</h2>
+          {userLineup ? (
+            <UserLineup lineup={userLineup} />
+          ) : (
+            <p>You have not created a lineup for this tournament.</p>
+          )}
+        </div> */}
+
       </div>
 
 

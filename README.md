@@ -1,3 +1,5 @@
+*Note: Vite API currently in-use, note Render API. Please reach out if you would like to view the app on Render.
+
 GolFan — Fantasy Golf
 
 Play. Predict. Compete.

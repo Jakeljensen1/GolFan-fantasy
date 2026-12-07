@@ -44,12 +44,13 @@ body {
 
 /* Card */
 .card {
-  background: white;
+  background: var(--golf-sand);
   padding: 1.25rem;
   border-radius: 12px;
   border: 2px solid var(--golf-green-light);
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
   transition: transform 0.15s ease;
+  width: 900px;
 }
 
 .card:hover {

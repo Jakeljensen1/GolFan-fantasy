@@ -4,7 +4,7 @@ import styles from "./UserLineup.module.css";
 export default function UserLineup({ lineup, onClose }) {
   if (!lineup) return null;
 
-  const { tournament, golfers, user, totalScore } = lineup;
+  //const { tournament, golfers, user, totalScore } = lineup;
 
   return (
     <div className={styles.wrapper}>

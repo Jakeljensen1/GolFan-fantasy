@@ -1,6 +1,7 @@
 .wrapper {
+  gap: 1rem;
   padding: 1rem;
-  background: white;
+  background: var(--golf-sand);
   border-radius: 8px;
   margin-bottom: 2rem;
 }
@@ -11,7 +12,6 @@
 }
 
 .playersGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  display: flex;
   gap: 1rem;
 }

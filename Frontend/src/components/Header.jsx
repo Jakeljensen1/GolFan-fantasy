@@ -32,7 +32,7 @@ export default function Header() {
         )}
 
         <Link to="/dashboard" className={styles.brand}>
-          GolFan
+          <b>GolFan &nbsp;&nbsp;&nbsp;&nbsp;</b><i> Play. Predict. Compete.</i>
         </Link>
       </div>
 
